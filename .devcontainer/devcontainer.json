@@ -1,0 +1,4 @@
+{
+  "image": "ubuntu",
+  "postCreateCommand": ".devcontainer/post-create.sh"
+}
